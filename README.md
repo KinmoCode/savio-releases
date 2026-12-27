@@ -1,20 +1,25 @@
-# Savio Video Downloader — Public Releases
+# Savio Video Downloader
 
-Public desktop installer releases for **[Savio Video Downloader](https://www.saviodl.com/)**, a clean web, desktop, and Android tool for saving online videos and audio in original resolution without pop-up ads.
+**[Savio](https://www.saviodl.com/)** is an online video downloader that runs in your web browser. There is no desktop app, mobile app or browser extension, and Savio does not show ads.
 
-## Web & Platform Tools
+- Previewing a public link is free and needs no account.
+- Downloading starts with a one-time $1.99 24-Hour Pass: unlimited downloads for 24 hours, plus 10 bonus credits that never expire.
+- A $4.99 pack gives 40 credits. Nothing renews automatically.
+- A download that fails does not use a credit, and getting the same link again within 24 hours is free.
 
-You can also save videos directly in your browser with no installation required:
+Current details: [pricing](https://www.saviodl.com/pricing), [FAQ](https://www.saviodl.com/faq) and [terms](https://www.saviodl.com/terms).
 
-- **Main App & Desktop Downloads:** [saviodl.com](https://www.saviodl.com/)
+## Web Tools
+
+- **Main site:** [saviodl.com](https://www.saviodl.com/)
 - **YouTube Video & Audio Downloader:** [saviodl.com/youtube-downloader](https://www.saviodl.com/youtube-downloader)
-- **Bilibili Downloader (1080p/4K):** [saviodl.com/bilibili-downloader](https://www.saviodl.com/bilibili-downloader)
+- **Bilibili Downloader:** [saviodl.com/bilibili-downloader](https://www.saviodl.com/bilibili-downloader)
 - **Instagram Reels & Video Downloader:** [saviodl.com/instagram-downloader](https://www.saviodl.com/instagram-downloader)
 - **TikTok Downloader:** [saviodl.com/tiktok-downloader](https://www.saviodl.com/tiktok-downloader)
 
-## Desktop Builds
+## Old Desktop Builds
 
-Check the [Releases](https://github.com/KinmoCode/savio-releases/releases) tab in this repository for signed desktop installers and update manifests.
+The files under [Releases](https://github.com/KinmoCode/savio-releases/releases) date from June 2026 and are no longer updated. Please use the web version.
 
 > Only download content you own or have permission to save. Savio is an independent utility and is not affiliated with YouTube, Bilibili, Instagram, TikTok, or X.
 
